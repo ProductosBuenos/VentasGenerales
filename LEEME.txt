@@ -1,0 +1,50 @@
+CAJA DE LA BODEGA - app instalable (Android y iPhone)
+=====================================================
+
+Qué hay en esta carpeta
+- index.html ............ la app completa
+- manifest.webmanifest .. nombre, colores e ícono para instalarla
+- sw.js ................. permite abrirla sin internet
+- icon-*.png ............ íconos
+
+1) PUBLICARLA (gratis, 2 minutos)
+La cámara del celular solo funciona si la app se abre desde una dirección https.
+Opción fácil: Netlify Drop
+  a. Descomprime el zip.
+  b. Entra a https://app.netlify.com/drop desde una computadora.
+  c. Arrastra la carpeta "caja-bodega" completa a la página.
+  d. Te da una dirección como https://algo-raro.netlify.app
+     (crea una cuenta gratis para que no se borre y para cambiarle el nombre,
+      por ejemplo https://caja-bodega-jerson.netlify.app).
+Opción alternativa: GitHub Pages (sube estos archivos a un repositorio y
+activa Pages en Settings > Pages).
+
+Para actualizar la app: vuelve a arrastrar la carpeta en Netlify (en "Deploys").
+Las ventas guardadas en los celulares no se pierden al actualizar.
+
+2) INSTALARLA EN EL CELULAR
+Ábrela con internet la primera vez (descarga el lector de códigos).
+- Android: abre la dirección en Chrome y toca "Instalar" (o menú ⋮ >
+  "Instalar app" / "Agregar a pantalla principal").
+- iPhone: ábrela en Safari, toca Compartir (cuadrado con flecha) >
+  "Añadir a pantalla de inicio".
+Al abrir el escáner, acepta el permiso de cámara.
+
+3) CÓMO SE USA
+- Escanear: toca "Escanear con la cámara". Pasa los productos uno tras otro
+  frente a la cámara: cada uno suena, vibra (Android) y se suma a la lista.
+  Si el código es nuevo, escribes el nombre y el precio una sola vez.
+  Toca "Listo" y luego "Registrar".
+- Voz: toca el micrófono rojo y di la venta, por ejemplo
+  "arroz dos kilos y medio a cuatro soles". Cada toque es una venta.
+  Si en tu celular el micrófono rojo no aparece o no responde, toca el
+  cuadro de texto y usa el micrófono del teclado: funciona igual.
+- Puedes mezclar voz y escaneo en la misma venta.
+
+4) IMPORTANTE SOBRE LOS DATOS
+- Las ventas se guardan dentro de cada celular (no en internet). Dos celulares
+  no comparten las ventas.
+- Usa "Copia de seguridad" cada semana y guarda el archivo en Drive o WhatsApp.
+  Con "Restaurar copia" recuperas todo en otro celular.
+- En iPhone, instálala en la pantalla de inicio: si solo la usas desde Safari,
+  iOS puede borrar los datos de páginas que no visitas en varios días.
